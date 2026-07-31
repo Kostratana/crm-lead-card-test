@@ -49,8 +49,7 @@ function App() {
   return (
     <main className="app-shell">
       <section className="hero">
-        <p className="eyebrow">CRM</p>
-        <h1>Мини-карточка лида</h1>
+        <h1>Мини-карточка лида CRM</h1>
         <p className="hero-text">
           Заполните контакт, сохраните лид и управляйте этапом сделки прямо в карточке.
         </p>
