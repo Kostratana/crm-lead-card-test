@@ -39,11 +39,11 @@ function LeadCard({ lead, onStageChange, onDeleteLead }) {
           <dd>{lead.responsible}</dd>
         </div>
         <div>
-          <dt>Этап</dt>
+          <dt>Этап сделки</dt>
           <dd>{lead.dealStage}</dd>
         </div>
         <div>
-          <dt>Запрошено ТЗ</dt>
+          <dt>Техническое задание</dt>
           <dd>{lead.specificationRequested ? 'Запрошено' : 'Не запрошено'}</dd>
         </div>
       </dl>

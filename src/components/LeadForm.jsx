@@ -50,7 +50,6 @@ function LeadForm({ onCreateLead, successMessage }) {
           <p className="section-label">Новый лид</p>
           <h2>Данные клиента</h2>
         </div>
-        <span className="badge">localStorage</span>
       </div>
 
       <div className="field-grid">
@@ -153,7 +152,7 @@ function LeadForm({ onCreateLead, successMessage }) {
       </label>
 
       <button className="primary-button" data-testid="save-lead-button" type="submit">
-        Сохранить
+        Сохранить карточку
       </button>
 
       {successMessage && (
